@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://anirudhatalmale6-alt.github.io/gsds-preview/sitemap.xml
